@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bathroom Tile Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🛁 Bathroom Tile Calculator</h1>
+
+<label>Round Wall Length (ft)</label>
+<input type="number" id="length">
+
+<label>Height (ft)</label>
+<input type="number" id="height">
+
+<label>Design Type</label>
+
+<select id="design" onchange="showExtraOptions()">
+    <option value="hl1hl2">HL1 + HL2</option>
+    <option value="hl1">HL1 Only</option>
+</select>
+
+<div id="extraSection" style="display:none;">
+
+<label>Add Extra Rows To</label>
+
+<select id="extraType">
+</select>
+
+</div>
+
+<button onclick="calculateTiles()">
+Calculate
+</button>
+
+<div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
